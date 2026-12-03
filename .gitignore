@@ -1,0 +1,14 @@
+# Track only Python source and the selected project files.
+*
+!*/
+!*.py
+!/.gitignore
+!/README.md
+!/requirements.txt
+!/Requirements-Driven Approach to the Development of LYFE.pdf
+
+# Keep virtual environments and caches out, even if they contain Python files.
+.venv/
+venv/
+__pycache__/
+.pytest_cache/
