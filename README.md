@@ -11,8 +11,7 @@ This example illustrates how a scientific requirement can be translated into a m
 
 Acceptance Criteria:
 1. Alternative models can be integrated without modifying the engine implementation.
-2. Models predict cumulative EGT increase in deg C through a common documented interface.
-3. Model predictions and integration can be independently verified against reference results.
+2. Models predict cumulative exhaust gas temperature increase (EGTI) in deg C through a common documented interface.
 
 ## Architecture
 
@@ -49,7 +48,9 @@ This separates scientific modelling from simulation-state management, allowing a
 
 ## Verification
 
-For criterion 1, one integration test runs both models through flights of 1.5 and 2.25 hours. For criterion 2, model-only tests compare the analytical result with a reference sum of cycle increments and regression predictions with hand-calculated targets.
+Criterion 1: An integration test executes identical flights using both model implementations without changes to the engine.
+
+Criteria 2: Model-only tests verify analytical and regression predictions against independently calculated reference values.
 
 ## Usage
 
